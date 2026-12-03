@@ -219,8 +219,10 @@ whether that answer allows the participant to continue, requires review, or mean
 ## Configure progression rules
 
 In the Workflow Builder, progression rules connect a question answer to a progression outcome. The **Progressions**
-panel is
-available as a Beta feature.
+panel is available as a Beta feature.
+
+> **Important:** Progression rules can only be added to **Single select** questions. You can add up to one rule for
+each answer choice. If you cannot find a question when adding a rule, check that it is a Single select question.
 
 1. Open **Setup** > **Workflows** and select **Edit** mode.
 2. Select **Progressions**.

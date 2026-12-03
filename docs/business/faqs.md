@@ -966,6 +966,14 @@ This can be used for seasonal recruitment, service periods, or programme windows
 
 ## Workflow progressions
 
+::: faq Why can't I add a progression rule to a question?
+Progression rules can only be added to **Single select** questions, with up to one rule for each answer choice. If the
+question is another type, it will not be available when you add a progression rule. If it is Single select, check
+whether each answer choice already has a rule.
+
+See [Progressions in workflows](about-picmi/understanding-progressions.md) for more information.
+:::
+
 ::: faq What does “Review Consent Required. The applicant has not yet requested a review.” mean?
 This message means a progression rule requires a review, but the applicant has not yet asked the business to review
 their application. The rule may have been triggered by an answer, but the applicant's request for review is a separate
