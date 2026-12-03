@@ -974,6 +974,16 @@ whether each answer choice already has a rule.
 See [Progressions in workflows](about-picmi/understanding-progressions.md) for more information.
 :::
 
+::: faq I have a Yes/No (Accept) question that needs a progression rule. What should I do?
+**Accept** questions are not available when you add a progression rule because rules can only be added to **Single
+select** questions. Create a new **Single select** question with **Yes** and **No** as its choices. You can use the same
+question wording. Then replace the **Accept** question with the new question in each affected workflow. Once the new
+question is in a workflow, you can add up to one progression rule for each choice in that workflow.
+
+See [Create and manage reusable questions](workflows/questions.md) for question types and how to add questions to a
+workflow, and [Progressions in workflows](about-picmi/understanding-progressions.md) for adding progression rules.
+:::
+
 ::: faq What does “Review Consent Required. The applicant has not yet requested a review.” mean?
 This message means a progression rule requires a review, but the applicant has not yet asked the business to review
 their application. The rule may have been triggered by an answer, but the applicant's request for review is a separate
