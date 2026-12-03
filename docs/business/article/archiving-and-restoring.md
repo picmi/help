@@ -22,6 +22,10 @@ Archiving:
 
 For opportunities, the existing [opportunity status](opportunity-status.md) stays the same. For applications, the existing [application status](../about-picmi/applications.md#application-status) stays the same.
 
+Archiving a job does not stop people who already have an **In Progress** application from continuing it. To stop an existing application, change its status to **Stop Application**. Add a shared [status message](status-message.md) to explain the change; the participant is notified when the status changes. You can update multiple applications and add a status message in the same [bulk status change](bulk-status-change.md).
+
+Archived jobs are not available in the **Job** filter in **Employment** > **People**. If you need to find applications for an archived job, restore the job first, then search for it in People.
+
 ## What archiving does not do
 
 Archiving does not:

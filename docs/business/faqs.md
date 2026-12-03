@@ -964,6 +964,14 @@ Intake End Date: 31 August
 This can be used for seasonal recruitment, service periods, or programme windows.
 :::
 
+## Jobs and applications
+
+::: faq I closed and/or archived a job, so why can people still apply?
+Archiving a job does not automatically stop applications that are already **In Progress**. Change those applications to **Stop Application** and add a shared [status message](article/status-message) to explain the change. The participant is notified when the status changes. You can change the status and add a message for multiple applications at once using [Bulk Status Change](article/bulk-status-change).
+
+Archived jobs are hidden from the **Job** filter in **Employment** > **People**. Restore the job if you need to find its applications there, then search for the applications and update their status. See [Archiving and restoring opportunities and applications](article/archiving-and-restoring) for more about what archiving does.
+:::
+
 ## Workflow progressions
 
 ::: faq Why can't I add a progression rule to a question?
