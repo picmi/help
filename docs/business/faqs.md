@@ -403,6 +403,17 @@ When contacting PICMI, see our [guide on writing emails to help us diagnose the 
 :::
 ::::
 
+::: faq Why does a person see “Whoops, something has gone wrong” after accepting an offer?
+If a person sees this message while PICMI is processing their contract, check the job's configuration as well as their
+application. In **People**, find the person and use [Customise Columns](article/customise-columns.md) to show the
+application check and job configuration check columns. Open any reported error to see what needs attention.
+
+For example, the job's **End date** may be empty even though the contract requires it through a
+[field substitution](article/insert-fields-in-a-contract-template.md). Add the required value to the job, then
+[check its configuration](article/checking-application-configuration.md). If the error remains, follow the general
+troubleshooting steps in the FAQ **What should I do if a person reports they can't complete an application?** below.
+:::
+
 :::: faq What should I do when an individual applying reports they cannot sign and can only Cancel/Refresh?
 
 This usually happens when the job has **no intake availability** (capacity reached or intake closed). You can
@@ -533,6 +544,23 @@ applicant, as well as stored against the application for later reference.
 * [How to change a status](article/changing-application-status)
 * [What changes can be made?](about-picmi/applications#business-actions)
 * [What is a status message?](article/status-message)
+  :::
+  ::::
+
+:::: faq Someone applied again after I cancelled their application. How did they do this?
+PICMI identifies an applicant's account by their email address. If someone applies using a different email address,
+PICMI treats it as a separate account and application. The new application may therefore go through the opportunity's
+usual workflow.
+
+To restrict applications to people you have invited, turn on **Invites only** in the opportunity's intake settings.
+When cancelling an application, you can also add a status message to explain the decision. Choose whether the message
+is internal for your records or visible to the applicant.
+
+::: prompt
+
+* [Configure intake and Invites only](article/opportunity-controls.md#change-intake--invites-only)
+* [Change an application status](article/changing-application-status.md)
+* [Add a status message](article/status-message.md)
   :::
   ::::
 
