@@ -26,6 +26,9 @@ and with the least effort needed from them.
   formal or apologetic.
 - Lead with the answer or the main finding. Then explain the evidence or reason, followed by the action the customer
   should take.
+- Write customer support responses so the person can solve the issue themselves. Provide enough verified information
+  and instructions, and invite them to come back if they cannot understand the guidance, cannot find instructions for
+  the task, or encounter an error.
 - Keep the response concise and specific to the customer's situation. Include enough context to make the conclusion
   understandable, but omit investigation steps that do not help the customer.
 - Use plain language and the product's established terms. Explain any necessary product term briefly.

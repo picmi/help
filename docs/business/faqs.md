@@ -1020,6 +1020,34 @@ See [Create and manage reusable questions](workflows/questions.md) for question 
 workflow, and [Progressions in workflows](about-picmi/understanding-progressions.md) for adding progression rules.
 :::
 
+:::: faq How can I require an answer to a question to be reviewed?
+Add a **Review** progression rule to the question. When a participant selects the configured answer, they must request
+a review before progressing.
+
+Progression rules are applied inside a workflow. If the same question is used in multiple workflows, add the same
+progression rule separately to each workflow. See [Progressions in workflows](about-picmi/understanding-progressions.md)
+for more about progression outcomes and reviews.
+
+The question must be a **Single select** question. See [Create and manage reusable questions](workflows/questions.md)
+for more about question types and reusable questions.
+
+::: instructions
+
+1. Go to **Setup** > **Workflows** and open the relevant workflow in **Edit** mode.
+2. Select **Progressions**.
+3. Select **Add progression rule**.
+4. Choose the question and the answer that should require review.
+5. Set the outcome to **Review**.
+6. Add an optional participant message explaining why the answer needs review.
+7. Save the rule.
+8. Repeat these steps in each workflow where the rule should apply.
+
+:::
+
+If the question is on the first page of the workflow, the progression check is guidance rather than an enforced
+requirement. Move the question to a later page if requesting a review must be mandatory.
+::::
+
 ::: faq What does “Review Consent Required. The applicant has not yet requested a review.” mean?
 This message means a progression rule requires a review, but the applicant has not yet asked the business to review
 their application. The rule may have been triggered by an answer, but the applicant's request for review is a separate
