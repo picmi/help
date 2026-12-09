@@ -1426,6 +1426,14 @@ suffix, enter the last two digits only.
 See [Bank Account Numbers (NZ)](guide/bank-account.md).
 :::
 
+::: faq Does PICMI check that a bank account number is correct?
+PICMI checks that a bank account number follows the expected format, but it cannot confirm that the account
+belongs to the person or verify every digit against their bank. An account number with a mistyped digit may still pass
+the format check. Ask the person to confirm their details against their bank records before arranging payment.
+
+PICMI uses a two-digit suffix for New Zealand bank accounts. See [Bank Account Numbers (NZ)](guide/bank-account.md).
+:::
+
 ::: faq Why is KiwiSaver employer contribution exporting as 3% instead of 3.5%?
 Check the employer subsidy setting on the relevant integration configuration. From 1 April 2026, 3.5% is the standard
 employer contribution rate, while 3% is only used where it is allowed and explicitly selected.
