@@ -124,6 +124,10 @@ precedence over the job setting, and the job setting takes precedence over the [
 setting](../integrations/tatou.md#configuration-settings). For more information, see [Job
 settings](opportunity-create.md#job-settings).
 
+Adding **End** requires an end date for every job whose workflow uses this template. See
+[the missing contract field FAQ](../faqs.md#why-is-a-field-missing-from-a-contract) for an end date example and steps
+to check affected jobs.
+
 ### Organisation (Sending)
 
 These fields describe the organisation sending the contract.

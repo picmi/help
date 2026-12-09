@@ -624,6 +624,37 @@ and [add a status message](article/status-message.md) providing update instructi
 
 ::::
 
+:::: faq Why is a field missing from a contract?
+When information is missing from a contract, check whether the template includes the matching field substitution and
+whether PICMI has a value for it. Depending on the field, that value can come from the job, organisation, workflow
+answers, or personal overrides.
+
+### Example: A missing end date
+
+The template uses the **End** field to insert the date. PICMI takes the date from the person's personal override when
+one is set, or from the job's **End date** otherwise.
+
+::: instructions
+1. In **People**, find the employee's application and open its vertical dots menu. Select **Contract and details**,
+   then open the **Contract** tab to check whether the agreement shows an end date.
+2. From the same application menu, select [**Personalise job conditions**](article/creating-individual-employment-conditions.md#change-personal-conditions)
+   and check **Job ends on**. If there is no personal override, check the job's **End date** in **Employment** > **Jobs**.
+   If the date needs to change for an individual who has already accepted, see
+   [how to change dates on an accepted application](#how-can-i-change-the-dates-of-a-job-on-an-accepted-application).
+3. In **Contracts**, find the template used by the job's workflow and open **Preview/edit**. Select **Navigate Inserted**
+   to see which fields the template already uses. If **End** is missing, switch to **Insert Fields** on the current
+   version, click where the date belongs, insert **End** from the **Listing** group and click **Save**.
+   See [how to insert fields](article/insert-fields-in-a-contract-template.md#insert-a-field-substitution).
+4. Adding **End** makes an end date required for every job whose workflow uses the template. Use the
+   [**Workflows** column](article/search-contract-templates.md#customise-the-columns) in **Contracts** to see which
+   workflows use it. Review the jobs that use those workflows, [set any missing job end dates](article/opportunity-status.md#update-opportunity-dates)
+   and run [**Check Configuration**](article/checking-application-configuration.md#run-check-configuration) on each job.
+5. After saving the template, go back to **People**. If the application is **Accepted**, select
+   [**Reissue**](article/changing-application-status.md) from its vertical dots menu. Ask the employee to check the
+   end date in the updated contract and accept it again.
+:::
+::::
+
 ::::: faq How can I change the dates of a job on an accepted application?
 This is change to the terms and the application must be reissued, the dates of the job changed in personal overrides and
 then re-agreed.

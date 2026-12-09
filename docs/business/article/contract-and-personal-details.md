@@ -33,3 +33,6 @@ Before acceptance, businesses can see question progress but not answer details o
 If you don't think this is the latest version, then use [update old information](update-old-information.md) and return
 :::
 ::::
+
+If information is missing from the contract, see
+[how to diagnose a missing contract field](../faqs.md#why-is-a-field-missing-from-a-contract).
