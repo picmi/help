@@ -1031,6 +1031,32 @@ Archiving a job does not automatically stop applications that are already **In P
 Archived jobs are hidden from the **Job** filter in **Employment** > **People**. Restore the job if you need to find its applications there, then search for the applications and update their status. See [Archiving and restoring opportunities and applications](article/archiving-and-restoring) for more about what archiving does.
 :::
 
+## Duplicating workflows
+
+:::: faq Will editing a question in a workflow copied from another organisation or orchard affect the original?
+Workflows can share questions, content blocks, contract templates and Values within the same PICMI organisation.
+Sharing is limited to that organisation, even if you have access to more than one.
+
+When you copy a workflow from one organisation to another, the receiving organisation gets its own copies of the
+questions, content blocks and contract templates. The copied workflow uses a [Value](workflows/values.md#use-a-value)
+with the same key if one already exists in the receiving organisation. Otherwise, PICMI copies the Value. Any edits
+you make in the receiving organisation apply only within that organisation.
+
+Before changing a copied question's wording or answer choices, check whether other workflows in that organisation use it.
+
+::: instructions
+
+1. In the organisation you copied the workflow into, go to **Setup** > **Workflows**.
+2. Find the copied workflow, click :::icon dots-vertical::: to open its menu, then select **Edit** mode.
+3. Select the question you want to change.
+4. In the **Inspector**, check **Used in other workflows**. Any workflow listed there uses the same question.
+
+:::
+
+To change a shared question for just the copied workflow, [create a separate question](workflows/questions.md#create-a-question)
+and replace the linked question in that workflow.
+::::
+
 ## Workflow progressions
 
 ::: faq Why can't I add a progression rule to a question?
