@@ -1038,8 +1038,7 @@ Workflows can share questions, content blocks, contract templates and Values wit
 Sharing is limited to that organisation, even if you have access to more than one.
 
 When you copy a workflow from one organisation to another, the receiving organisation gets its own copies of the
-questions, content blocks and contract templates. The copied workflow uses a [Value](workflows/values.md#use-a-value)
-with the same key if one already exists in the receiving organisation. Otherwise, PICMI copies the Value. Any edits
+questions, content blocks and contract templates. Any edits
 you make in the receiving organisation apply only within that organisation.
 
 Before changing a copied question's wording or answer choices, check whether other workflows in that organisation use it.
