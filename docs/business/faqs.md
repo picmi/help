@@ -675,6 +675,8 @@ then re-agreed.
 The person on the application will be notified so ensure the date changes are done immediately
 :::
 ::::
+
+For a fixed-term extension, see [how to extend fixed-term employment agreements in PICMI](#how-can-i-extend-fixed-term-employment-agreements-in-picmi).
 :::::
 
 ::::: faq I want to send out an application and am still negotiating pay rates (e.g., salary), what to do?
@@ -1296,6 +1298,57 @@ The job rate stays **$24/hr**, but Sarah's **personal conditions override it**.
 | Pay changes for everyone doing that job  | **Update job conditions**                   |
 | Pay changes for one worker only          | **Update personal conditions**              |
 
+:::
+
+::: faq How can I extend fixed-term employment agreements in PICMI?
+You can vary the existing agreements by reissuing the applications, or issue new agreements for the extra work period.
+For a group of employees, a separate job makes it easier to see who has accepted an extension, especially when people
+respond at different times.
+
+**Vary the existing agreements**
+
+1. If the extension applies to everyone on a job, [update the job's end date](article/opportunity-status.md#update-opportunity-dates)
+   in **Employment** > **Jobs**. If it applies only to selected employees, use individual conditions.
+2. In **People**, select the affected **Accepted** applications and choose **Reissue**. Use
+   [**Bulk Status Change**](article/bulk-status-change.md) to reissue multiple applications with a shared status message
+   explaining the proposed extension and asking employees to review it.
+3. If an employee needs an individual end date or already has an end date override, open
+   [**Personalise job conditions**](article/creating-individual-employment-conditions.md#change-personal-conditions) and
+   update **Job ends on** as soon as you reissue, because reissuing notifies the employee. Check that the revised
+   agreement shows the intended end date and the reason for the fixed term. Each employee must accept the revised terms.
+
+Reissuing an accepted agreement carries no additional PICMI fee. Following up on the original applications may take
+more staff time than tracking acceptances on a separate job. Use your own HR records to track who has accepted,
+declined or is still to respond. Avoid cancelling an existing application to record that an employee declined the
+extension or has yet to respond.
+
+**Issue new agreements for the extra work period**
+
+1. In **Employment** > **Jobs**, open the existing job's :::icon dots-vertical::: menu and select **Duplicate Job**.
+   Update the new job's name and dates, and check that its agreement wording reflects the extra work period.
+2. On the new job, choose **Send Invite**. Copy the employees' email addresses into the
+   [bulk invite import](article/opportunity-send-invite.md#send-bulk-invites-from-a-spreadsheet-application) and include
+   a message explaining the proposed extension.
+3. Track responses against the new job and follow up before the current agreements expire. The
+   [standard PICMI contract fee](about-picmi/billing.md#per-contract-fee) applies to each new agreement accepted.
+
+See [whether you need a variation or a new agreement](#do-i-need-a-variation-or-a-new-agreement-to-extend-a-fixed-term-contract)
+for the New Zealand employment requirements that apply to either option.
+:::
+
+::: faq Do I need a variation or a new agreement to extend a fixed-term contract?
+In New Zealand, you can agree a written variation to the existing employment agreement or offer a new fixed-term
+agreement. Get each employee's written agreement before the current term expires. Under section 66 of the Employment
+Relations Act 2000, you need a genuine reason based on reasonable grounds for the fixed term. Explain the reason and
+when or how employment will end before the employee agrees, and record both in the variation or new agreement.
+See [Employment New Zealand's guidance on extending fixed-term agreements](https://www.employment.govt.nz/starting-employment/types-of-worker/permanent-or-fixed-term#extending-a-fixed-term-agreement).
+
+PICMI used AI to help prepare this summary of section 66. For advice on your circumstances, check the wording and
+process with an employment lawyer or qualified HR adviser. PICMI provides product guidance and accepts no
+responsibility for reliance on this summary as employment advice.
+
+See [how to extend fixed-term employment agreements in PICMI](#how-can-i-extend-fixed-term-employment-agreements-in-picmi)
+for the steps to reissue existing agreements or send new ones.
 :::
 
 ::: faq What if I'm unsure whether to create new application or reissue?
