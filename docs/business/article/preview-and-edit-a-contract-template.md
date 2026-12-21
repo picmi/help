@@ -1,121 +1,99 @@
 # Preview and edit a contract template
 
-Contract templates can be opened in **Preview/edit** so you can review the template name, read the contract text, work with the inserted field chips, and move between the current version and older saved versions.
+Use the current template to edit the document, check its fields against a linked job or proposal, or review older
+saved versions.
 
-:::: explanation
-## What you can review
-
-* **Contract Template**: the template name is shown at the top of the page
-* **Contract text**: the full agreement text and any inserted chips
-* **Current version**: the editable working version of the contract template
-* **Version history**: older saved versions that can be previewed
-* **Insert mode**: used to add field substitutions from the available field groups on the editable current version
-* **Navigate Inserted**: used to click through the chips already placed in the contract and jump to their locations in the text
-
-::: prompt
-Changes to a contract template affect future contracts created from that template, not contracts that have already been completed.
-:::
-::::
-
-:::: instructions
 ## Open a contract template
 
-1. Locate **Menu**, select **Contracts**
-2. Locate the contract template row :::icon checkbox-marked-outline:::
-3. Click :::icon dots-vertical::: to open the menu
-4. Select **Preview/edit**
+::: instructions
 
-The contract template editor will open.
-::::
+1. Go to **Setup** > **Contract templates**.
+2. Find the template row and open the :::icon dots-vertical::: menu.
+3. Select **Preview/edit**.
+4. Check the template name and confirm that you are viewing **Current** before editing.
+5. Edit the document or [insert an inline value](../workflows/inline-values.md) using the :::icon tag-outline::: control
+   in the formatting toolbar. Select **Save** when your changes are ready.
 
-:::: instructions
-## Review the contract template
+:::
 
-1. Check the template name shown in the header
-2. Read through the contract text
-3. Check whether you are viewing the **Current** version or an older saved version
-4. Use **Insert Fields** to add field substitutions when editing the current version
-5. Use **Navigate Inserted** to review the fields already used
+## Use the editor toolbar
 
-This view is used for both reviewing and updating the contract template.
-::::
+- The classification badge describes the types of opportunities that use the template. **none** means no
+  opportunity type is attached.
+- :::icon history::: **Version history** opens the dated list of saved document versions.
+- :::icon printer::: **Print** lets you [print the open version or save it as a PDF](./print-a-contract-template.md).
+- **Save** saves the edited document as a new **Current** version. The button is available when the current
+  document has unsaved changes and its fields are valid.
+- :::icon school-outline::: **Tour guide** starts a walkthrough of the contract editor. Use the tour from
+  **Current** after the editor loads.
+- :::icon help-circle-outline::: **Help** shows a short explanation. Select **Learn more** to open this Help Centre
+  article.
 
-:::: instructions
-## View the current version
+## Review or reuse a saved version
 
-1. Open the contract template using **Preview/edit**
-2. In the header, locate the version history button :::icon history:::
-3. Check for the row marked **Current**
-4. Select **Current** if needed
+::: instructions
 
-The current version is the editable version of the contract template.
+1. In the template header, select :::icon history::: **Version history**.
+2. Choose a row by its date or version label. **Current** is the most recently saved document. Earlier entries
+   appear below it in reverse date order with numbered **Version** labels.
+3. Review the document in **Preview**. Earlier versions are read-only.
+4. To reuse wording from an earlier version, copy the text you need, return to **Current**, and paste it into the
+   document. Check the inserted fields, then select **Save** to create a new **Current** version.
+
+:::
+
+## Preview field values
+
+::: instructions
+
+1. Open **Preview linked listings** in the current template and select a listing. The picker can also appear as
+   **Preview linked jobs** or **Preview linked proposals**, depending on how the template is used.
+2. Under **Preview fields in document**, select **Preview values** to see what PICMI can resolve in the selected
+   context. Select **Field names** to show the chip labels again.
+3. To check one chip, open its arrow menu and select **Preview value** or **Show field name** where available.
+   To check fields in a list, open **Document fields** and select **Used in document**. Select **Locate** or
+   **Locate next** to jump to a field in the document.
+
+:::
+
+The preview uses available organisation and linked opportunity values. Application-specific information may
+be unavailable until there is an application. Choosing a listing changes the preview context.
+
+## Check for missing values
+
+::: instructions
+
+1. Select **Check for missing values**. PICMI opens **Check Document Fields** and starts with all linked
+   listings, jobs or proposals.
+2. To check specific opportunities, choose the **Selected** option under **Check scope**, select the opportunities,
+   then select **Run check**.
+3. Review the missing and checked counts. Use **Locate** beside a field to find its chip in the document.
+   Select **Show passed** to see the fields that have values, where available.
+4. If the field belongs in the document, use **Fix at source** where a link is available. If the field is extra,
+   use **Locate** to find and remove the chip. Run the check again to verify the result.
+
+:::
 
 ::: prompt
-When viewing **Current**, the formatting toolbar and field insertion controls are available.
+**No linked listings to check** can appear alongside **No missing fields found**. PICMI can still check shared
+fields, such as sending organisation details and organisation Values. The missing count covers the fields
+that were checked. To check listing fields, use a job or proposal linked to the template. Applicant-specific
+values require an application.
 :::
-::::
 
-:::: instructions
-## Edit the current version
+### Where Fix at source takes you
 
-1. Open **Current**
-2. Click in the contract text to type or update content
-3. Use the formatting toolbar as needed
-4. Use **Insert Fields** to add or replace field substitutions
-5. Click **Save** when finished
+In the **Fix at source** column, select the source button, then choose **Open** or **Open in new tab**.
 
-Changes can only be made on the current version.
-::::
+| Missing value                   | Source button | What opens                                                                         |
+|---------------------------------|---------------|------------------------------------------------------------------------------------|
+| A linked job field              | **Job**       | The linked job's edit panel in **Employment** > **Jobs**.                          |
+| A linked service proposal field | **Proposal**  | The linked proposal's edit panel in **Services** > **Proposals**.                  |
+| A sending organisation field    | **Profile**   | **Setup** > **Business profile** for the sending organisation.                     |
+| A reusable organisation Value   | **Value**     | **Setup** > **Values**, with the linked Value selected when PICMI can identify it. |
 
-:::: instructions
-## Open version history
+If a row has no source button, use **Locate** to find the chip and check which value it uses. Applicant-specific
+details, such as personal information and answers, need the relevant application.
 
-1. Open the contract template using **Preview/edit**
-2. Click the version history button :::icon history:::
-3. Review the list of saved versions by date
-4. Select the version you want to view
-
-The selected version will open in preview mode.
-
-::: prompt
-Older versions are read-only. They are for reviewing what was saved at that time.
-:::
-::::
-
-:::: instructions
-## Review an older version
-
-1. Open a version from **Version history**
-2. Read the contract text and field substitutions
-3. Compare it with the current version if needed
-
-Older versions are shown in preview mode and cannot be edited.
-::::
-
-:::: instructions
-## Understand preview mode on older versions
-
-1. Open a saved version from the version history list
-2. Review the contract text only
-3. Note that field insertion controls are not available
-4. Return to **Current** if changes are required
-
-Preview mode is useful when checking what the contract template looked like at a previous point in time.
-::::
-
-:::: instructions
-## Return from version history to the editable version
-
-1. Click the version history button :::icon history:::
-2. Select **Current**
-
-This returns you to the editable version of the contract template.
-::::
-
-:::: instructions
-## Return to the contract template list
-
-1. Click the :::icon arrow-left::: back arrow in the top left
-
-You will return to the contract template list.
-::::
+- [Insert fields](./insert-fields-in-a-contract-template.md)
+- [Locate and remove fields](./navigate-inserted-fields-in-a-contract-template.md)

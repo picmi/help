@@ -1,0 +1,64 @@
+# Design prompt: Inline values
+
+Create a one-page portrait explainer for business users who configure PICMI workflows and contracts. The reader should
+understand inline values in about 30 seconds and know why it is worth setting up the sources once.
+
+## Teaching approach
+
+Start with a concrete before-and-after, like a mail merge. Show a short line in a template with one highlighted chip,
+then show that same line with the actual value in the same position. Use the same colour for the chip and its replacement
+so the visual makes it clear what changes and what stays the same. Use the term **inline value** for the chip and
+**replacement** for what happens. Define the idea from the example so readers can follow it without knowing mail merge.
+
+## On-page copy and layout
+
+Use the following copy. Arrange the page in this reading order. Keep the before-and-after example the largest element
+after the title. Use the three later sections to answer where, when and why.
+
+**Inline values**
+
+*Set up the wording once. PICMI fills in the details.*
+
+### Like a mail merge
+
+**In your template**
+Your induction is at [Induction location].
+
+**What the applicant sees**
+Your induction is at the Packhouse training room.
+
+### Where you can use them
+
+- **In the workflow** — content blocks, question wording and choice labels.
+- **In contract templates** — organisation Values, workflow answers, job or service proposal details, and details about
+  the applicant, whether a jobseeker or a business.
+
+### When the details are ready
+
+Show these three labels as a simple left-to-right flow with one short line below each.
+
+- **Set up the wording** — Choose the source for each inline value.
+- **Show the workflow** — PICMI fills in available details as the applicant sees the content.
+- **Prepare the agreement** — Some answers and applicant details are only available later.
+
+### Why set it up?
+
+Reuse wording across workflows and contracts. Keep details consistent and maintain shared Values in one place.
+
+**Start simple.** A fixed value brings in one source. Dynamic values need a condition and two outcomes. Calculated
+values need numeric inputs and operations. Set them up and check the result in preview.
+
+## Accuracy and visual direction
+
+Use a polished portrait A4 layout with a white background, PICMI green accents, soft neutral panels, simple line icons,
+and generous spacing. Use accessible contrast, clear print-sized type and New Zealand English. Use a document-and-tag
+diagram for the example, without reproducing the application interface. Use the quoted on-page copy and avoid adding
+decorative text, badges or extra headings. The induction location is an illustrative organisation Value.
+
+Make the timing clear: PICMI fills a replacement using the source available in the current workflow or agreement
+context. Some inputs depend on the linked listing or on details supplied later in the application. Do not imply that
+every field is known at setup, that every source is available in every editor, or that changing a source rewrites a
+signed agreement. Keep the three types in the final section secondary to the replacement example.
+
+Omit the PICMI logo and wordmark unless the exact official asset is supplied for this generation. Never draw, restyle
+or approximate it. Deliver one portrait PNG suitable for the Help Centre and printing.

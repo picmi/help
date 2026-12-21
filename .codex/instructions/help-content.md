@@ -66,12 +66,19 @@ This note supports the task.
 - Bold visible UI labels, buttons, menus, tabs, and field names, for example **Save** or **People**.
 - For row actions, use the established pattern: locate the row, click the vertical dots menu, then select the action.
 - Prefer PICMI terms already used by nearby pages, such as opportunity, application, participant, organisation, workflow, proposal, and jobseeker.
+- For the editor feature, use **Inline value** and the options **Fixed value**, **Dynamic value**, and
+  **Calculated value**. Use **Values** for the **Setup** page that manages reusable organisation data. Keep
+  implementation terminology in technical references.
 
 ## Instructions Style
 
 - External help pages should normally use detailed steps, not compressed internal shorthand.
 - Start procedures from a recognisable top-level area such as **People**, **Employment** > **Jobs**, **Services** > **Proposals**, or **Setup**.
-- Use numbered steps for ordered actions.
+- Use numbered steps for ordered actions. Start with a verb and describe one visible action per step.
+- State the role, permission, or record state before a procedure when it affects whether the controls appear.
+- Use **Setup** > **Workflows** for a navigation path. Use the same verified control label wherever a task is linked.
+- End procedures with the result the reader can check. Explain differences by role or screen size only when they
+  change how the reader completes the task.
 - Use bullets under a step for options, fields, or explanations.
 - Keep prompt blocks short, usually one to three sentences.
 - Do not add screenshots unless specifically requested.
@@ -85,6 +92,14 @@ This note supports the task.
 
 ## Validation
 
+- After the last content edit to a Markdown page that contains a table, run WebStorm's MCP `reformat_file` on that
+  page. Use the configured WebStorm MCP connection and check the tool schema. In WebStorm 2026.2, pass the open
+  project's root as `projectPath` and the document's project-relative path in the `files` array. Use the project's
+  Markdown code style with **Format tables** enabled.
+- If the MCP formatter is unavailable, align the pipes and column widths in the tables you changed. Preserve cell
+  content, alignment markers, and surrounding Markdown.
+- Review the formatting diff before running the build. Keep table whitespace changes and preserve unrelated
+  prose, links, and PICMI Markdown containers.
 - Run `yarn docs:build` after content, sidebar, component, plugin, or VitePress config changes when practical.
 - If the build fails because of pre-existing unrelated content, report the failure and the relevant lines.
 - Do not edit `docs/.vitepress/dist/` to fix build output. Fix the source markdown, component, plugin, or config instead.

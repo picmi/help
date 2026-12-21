@@ -22,20 +22,10 @@ content, check whether the Library Item is used in other workflows.
 
 :::
 
-## Create a workflow
+## Create a workflow from an existing workflow
 
-::: instructions
-
-1. Go to **Setup** > **Workflows**.
-2. Select **Create workflow**.
-3. Enter the workflow **Title** and **Description**.
-4. Add the pages and Library Items needed for the participant journey.
-5. Save the workflow as a draft.
-
-:::
-
-The exact action for changing a workflow from **Draft** to **Live** is not documented here. Confirm the publishing
-process with the PICMI product team before documenting or using it.
+Go to **Setup** > **Workflows**, select **Add Workflow**, and choose a source in **Add from existing workflow**.
+Follow [Copy a workflow](./copying-workflows.md) to check the items and settings in the new workflow.
 
 ## Add and organise pages
 
@@ -120,7 +110,7 @@ choices, rules, or content, create or link a separate Library Item instead.
 
 For a seasonal orchard workflow, create pages for **Personal information**, **Right to work**, **Health and safety**,
 and **Agreement**. Add the passport question to **Right to work**, drag the safety video above the safety questions,
-and validate the workflow before making it live.
+and validate the workflow before using it on an opportunity.
 
 ## Common mistakes
 

@@ -1,6 +1,6 @@
 # Validate and troubleshoot workflow issues
 
-Use **Validate** after structural changes and before making a workflow live. Validation identifies workflow warnings and
+Use **Validate** after structural changes and before using the workflow on an opportunity. Validation identifies workflow warnings and
 errors and shows where they occur.
 
 ## Validate a workflow
@@ -30,11 +30,6 @@ required questions, participant-facing text, choices, images, videos, contracts,
 If validation identifies an issue on the **Right to work** page, open that page from the issue location, inspect the
 affected passport question in the **Inspector**, apply the suggested resolution, and validate again. Then preview the
 page on mobile to check the participant experience.
-
-::: prompt
-The exact process for changing a workflow from **Draft** to **Live** is not documented here. Confirm the publishing
-workflow with the PICMI product team.
-:::
 
 ## Related articles
 

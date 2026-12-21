@@ -12,10 +12,8 @@ signing declarations, and reviewing/accepting agreement terms. These steps are o
 application is linked to an opportunity and an organisation, and may vary depending on organisation settings and
 individual conditions.
 
-Once all the criteria are met, an _offer_ is made. This offer needs to be agreed upon by the participant. Between the
-offer
-and
-the final acceptance, there is an _agree_ stage to allow for a legally required cooling-off period.
+For an employment application, PICMI checks vacancies, required steps and workflow progressions before making an
+offer available. The participant can review and agree to the offer. PICMI saves the agreement when they accept it.
 
 Each application at its particular status has **status message**. A status message in PICMI provides additional
 information about the current stage of an application, helping both the business and the participant applying to
@@ -32,13 +30,9 @@ each status can include a **status message** with more details. When the status 
 
 ## Application status
 
-In PICMI, an **application status** refers to the current stage or progress of a participant's application as they move
-through the process of potentially securing a contract. It helps both the business and the participant track where they
-are
-in the journey, from an invitation to apply to receiving and agreeing to an offer. Common statuses might include stages
-like *in progress* (while answering questions or submitting documents), *offer made* (when all criteria have been met
-and an offer is extended, including the cooling-off period before acceptance), and *accepted* (when the contract is
-finalised). The status changes dynamically based on the actions taken by the participant and the business.
+An **application status** shows the current stage. **In Progress** covers applications still being worked on.
+**Offered** means an offer is available. **Accepted** means the participant has agreed to it. The status changes
+as the participant or business takes actions on the application.
 
 ## When businesses can see application answers and files
 

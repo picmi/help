@@ -1,44 +1,41 @@
 # Insert fields in a contract template
 
-Field substitutions are inserted into a contract template using **Insert Fields :::icon plus-circle-outline:::** mode.
-These fields appear as chips and are replaced with actual job, organisation, workflow, or personal details when a
-contract is generated.
+A field chip supplies a value from a job, proposal, organisation, application or other available source when PICMI
+generates a contract. Use [**Inline value**](../workflows/inline-values.md) in the editor toolbar to insert a fixed, dynamic or
+calculated value in the document.
 
-Also see
+## Read the Document fields pane
 
-* [Field groups and search text](filter-fields-by-group-label-in-a-contract-template.md)
-* [Navigate Inserted :::icon crosshairs-gps:::](navigate-inserted-fields-in-a-contract-template.md) mode
-
-:::: instructions
-
-## Switch to insert mode
-
-1. Open the contract template using [Preview/edit](preview-and-edit-a-contract-template)
-2. Click **Insert Fields  :::icon plus-circle-outline:::**
-
-The available field groups and chips will be shown below the contract text.
-::::
-
-:::: instructions
+- **All fields** shows what you can insert, including fields already in the template. **Used in document** shows
+  only fields that already appear in the document.
+- Each row shows the field name. **Used once** or **Used 2 times**, for example, counts the chips for that field
+  in this document. When a preview value is available, it appears under the name or usage count.
+- **Values** groups the fixed [Values your organisation manages](../workflows/values.md). Other categories show
+  fields from sources such as a job, proposal or organisation profile.
+- Select **Refresh** to reload the available fields and refresh the organisation details and Values used in previews.
+- Select :::icon close::: to close the pane. Use the help icons by **Document fields** and **Category** for
+  guidance on field actions and filtering.
 
 ## Insert a field substitution
 
-1. Click in the contract text where the field should be added
-2. Locate the correct field group
-3. Click the chip to insert it into the contract
+::: instructions
 
-The chip will be added to the contract text.
+1. Open **Setup** > **Contract templates**, then [open the template for editing](./preview-and-edit-a-contract-template.md).
+2. Place the cursor where you want the field to appear.
+3. Select **Open document fields** and choose **All fields**.
+4. Use **Search fields** or **Category** to find the field, then select **Insert** on its row.
+5. Check the chip in the document. Select **Save** when you finish editing.
 
-::: prompt
-The same chip can be added multiple times to a contract template.
 :::
-::::
 
-## InformationField catalogue
+Use **Insert again** from a field's actions menu in **Used in document** to place another occurrence at the cursor.
+See [filter fields](./filter-fields-by-group-label-in-a-contract-template.md) or
+[locate and remove fields](./navigate-inserted-fields-in-a-contract-template.md).
 
-The following active fields are defined in PICMI's `InformationField` enum. They are grouped in the same way as the
-field groups shown in a contract template. The available groups still depend on whether the contract is for employment
-or a service proposal.
+## Contract field reference
+
+These fields are grouped by their source. The available fields depend on whether the contract is for employment or a
+service proposal.
 
 ## How job information is used in a contract
 
@@ -68,9 +65,7 @@ especially a year, in fixed template wording when the date should come from a jo
 Before sending an invite, review the job details and the contract template together to check that the fixed wording and
 the inserted values are complete and do not duplicate or contradict each other.
 Use [Preview and edit](preview-and-edit-a-contract-template)
-to review the template and [Navigate inserted](navigate-inserted-fields-in-a-contract-template) to find the chips
-already
-used in it.
+to review the template and [Locate and remove fields](navigate-inserted-fields-in-a-contract-template) to find the chips already used in it.
 
 ### Information (Individual)
 

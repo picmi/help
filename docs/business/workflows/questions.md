@@ -3,6 +3,9 @@
 Questions are reusable Library Items that collect information from participants. A question can be linked to several
 workflows, so check its usage before editing it.
 
+Use an [inline value](./inline-values.md) in a question prompt, hint or choice label to insert a field, reuse a
+Value or display a result.
+
 ## Who this is for
 
 This article is for organisation and business users who create application or onboarding workflows.

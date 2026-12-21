@@ -23,15 +23,15 @@ you want participants to complete before you begin.
 
 ## Builder modes
 
-| Mode        | Use it to                                                                         |
-|-------------|-----------------------------------------------------------------------------------|
-| **Edit**    | Change the workflow structure, page and item placement, and linked Library Items. |
-| **Preview** | Check the participant experience on desktop, tablet, and mobile.                  |
-| **Review**  | Inspect the workflow structure and export its contents.                           |
+| Mode        | Use it to                                                                                            |
+|-------------|------------------------------------------------------------------------------------------------------|
+| **Edit**    | Change the workflow structure, page and item placement, linked Library Items, and progression rules. |
+| **Preview** | Check the participant experience on desktop, tablet, and mobile.                                     |
+| **Review**  | Inspect the workflow structure and export its contents.                                              |
 
-::: prompt **Review** is for checking the workflow structure. It is different from a **Review** outcome in Progressions,
-which is not
-available for configuration in the current Workflow Builder interface.
+::: prompt
+Use **Review** mode to check the workflow structure. To configure a progression rule with a **Review** outcome,
+open [Progressions in Workflow Builder Edit mode](../about-picmi/understanding-progressions.md#configure-progression-rules).
 :::
 
 ## Workflow structure and reusable content
@@ -48,19 +48,20 @@ Workflow item types include **Question**, **Information**, **Contract**, **Page 
 **Video**, and **Data**. Questions, Information, contracts, and Content Blocks are reusable Library resources; the
 workflow determines their placement and order.
 
-## Workflow details and status
+## Work in the editor on a smaller screen
 
-Depending on your permissions and the workflow, the workflow details show its title, description, linked opportunities,
-and whether it is in **Draft** or **Live** status.
+In **Edit** mode on narrower screens, the editor sections stack vertically. Use **Pages** and **Workflow items** above the editor
+to jump between sections. When you edit an item, its editing panel opens below the workflow. Use **Preview** to check the participant layout
+in desktop, tablet and mobile frames.
 
-- Use the title and description to identify the purpose of the workflow.
-- Check linked opportunities before making a structural change, because the change may affect more than one opportunity.
-- Treat **Draft** and **Live** as status information. The exact process for changing a workflow to **Live** needs
-  confirmation from the PICMI product team.
+## Check linked opportunities
+
+Review which jobs or proposals use the workflow before making structural changes. The editor header shows linked
+opportunities and validation issues. For changes that need a separate workflow, see [Copy a workflow](./copying-workflows.md).
 
 ## Validation and issues
 
-Use **Validate** after structural changes and before making a workflow live. Validation identifies workflow problems and
+Use **Validate** after structural changes and before using the workflow on an opportunity. Validation identifies workflow problems and
 shows where they occur. Open the affected page or workflow item to inspect the details, then follow the suggested
 resolution.
 

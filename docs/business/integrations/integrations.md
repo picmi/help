@@ -8,6 +8,8 @@ compliance purposes.
 [Employer KiwiSaver Subsidy Rates](../guide/kiwisaver-subsidy-rates) were changed as at 1 April 2026
 :::
 
+To connect an AI agent to PICMI, see [Use PICMI with an agent](./using-picmi-with-an-agent.md).
+
 ## Overview
 
 PICMI’s core purpose is to get people from job application to a signed employment contract as quickly as possible by
@@ -69,25 +71,25 @@ planning](api-authentication.md).
 
 | **System**                                               | **Type**          | **API** | **CSV** | **PDF**    |
 |----------------------------------------------------------|-------------------|:-------:|:-------:|------------|
-| [AgriSmart](agrismart){#agrismart}                       | All in one        |         |    ✓    |            |
-| [CheckWorkRights](check-work-rights){#check-work-rights} | Labour Management |    ✓    |         |            |
-| [Crystal](crystal){#crystal}                             | Payroll           |         |    ✓    |            |
-| [Dataphyll](dataphyll){#dataphyll}                       | Timesheets        |    ✓    |         |            |
-| [EmploymentHero](employment-hero){#employment-hero}      | Payroll           |    ✓    |         |            |
-| [Hectre](hectre){#hectre}                                | Labour Management |    ✓    |    ✓    |            |
+| [AgriSmart](agrismart){#agrismart}                       | All in one        |         |   ✓    |            |
+| [CheckWorkRights](check-work-rights){#check-work-rights} | Labour Management |   ✓    |         |            |
+| [Crystal](crystal){#crystal}                             | Payroll           |         |   ✓    |            |
+| [Dataphyll](dataphyll){#dataphyll}                       | Timesheets        |   ✓    |         |            |
+| [EmploymentHero](employment-hero){#employment-hero}      | Payroll           |   ✓    |         |            |
+| [Hectre](hectre){#hectre}                                | Labour Management |   ✓    |   ✓    |            |
 | Immigration NZ{#immigration-nz}                          | Visa              |         |         | contact us |
-| [iPayroll](ipayroll){#ipayroll}                          | Payroll           |    ✓    |         |            |
-| [KeyLink](keylink){#keylink}                             | Payroll           |         |    ✓    |            |
-| [MYOB IMS](myob-ims){#myob-ims}                          | Payroll           |         |    ✓    |            |
-| [PackManager](packmanager){#packmanager}                 | Labour Management |         |    ✓    |            |
-| [PayHero](payhero){#payhero}                             | Payroll           |    ✓    |         |            |
-| [PaySauce](paysauce){#paysauce}                          | Payroll           |    ✓    |         |            |
-| [Smartly](smartly){#smartly}                             | Payroll           |         |    ✓    |            |
-| [SmoothPay](smooth-pay){#smoothpay}                      | Payroll           |    ✓    |         |            |
-| [SnapGrow](snapgrow){#snapgrow}                          | Onsite Management |         |    ✓    |            |
-| [Tātou](tatou){#tatou}                                   | Onsite Management |    ✓    |         |            |
-| [Tickbox](tickbox){#tickbox}                             | Training          |    ✓    |         |            |
-| [Xero](xero){#xero}                                      | Finance           |    ✓    |         |            |
+| [iPayroll](ipayroll){#ipayroll}                          | Payroll           |   ✓    |         |            |
+| [KeyLink](keylink){#keylink}                             | Payroll           |         |   ✓    |            |
+| [MYOB IMS](myob-ims){#myob-ims}                          | Payroll           |         |   ✓    |            |
+| [PackManager](packmanager){#packmanager}                 | Labour Management |         |   ✓    |            |
+| [PayHero](payhero){#payhero}                             | Payroll           |   ✓    |         |            |
+| [PaySauce](paysauce){#paysauce}                          | Payroll           |   ✓    |         |            |
+| [Smartly](smartly){#smartly}                             | Payroll           |         |   ✓    |            |
+| [SmoothPay](smooth-pay){#smoothpay}                      | Payroll           |   ✓    |         |            |
+| [SnapGrow](snapgrow){#snapgrow}                          | Onsite Management |         |   ✓    |            |
+| [Tātou](tatou){#tatou}                                   | Onsite Management |   ✓    |         |            |
+| [Tickbox](tickbox){#tickbox}                             | Training          |   ✓    |         |            |
+| [Xero](xero){#xero}                                      | Finance           |   ✓    |         |            |
 
 ::: prompt
 **API:** stands for application programming interface and means that data is sent directly between PICMI and the other

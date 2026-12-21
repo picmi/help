@@ -55,9 +55,8 @@ The update summarizes the review outcomes; individual decisions do not generate 
 :::
 
 ::: faq How do I cancel my application?
-You can cancel an application at anytime and the employer will see this and be notified.
-The action depends on your application status. If your application is **To Complete**, choose **Decline** to stop it. If
-you have already accepted an offer and the application is **Accepted**, you will need to look in the contract for employer details and contact them directly to cancel the contract.
+If your application is **To Complete**, choose **Decline** where offered to stop the application. If you have
+already accepted an offer, contact the employer using the details in your contract to discuss ending the agreement.
 See [Understanding applications](article/applications.md#actions-you-can-take) for the actions available at each stage.
 If you need to access your application, see [how to sign in](article/sign-in.md) or [what to do if you can't find an email](../email-not-found).
 

@@ -56,6 +56,18 @@ access methods inside them, and finally the workflow structure that makes the ex
     </div>
   </details>
 
+  <details id="inline-values" class="one-pager-card one-pager-card--wide">
+    <summary>
+      <span class="one-pager-card__preview"><img :src="inlineValues" alt="Inline values infographic preview"></span>
+      <span class="one-pager-card__body"><h2>Inline values</h2><small>How PICMI fills in details in reusable wording, from the workflow to the agreement.</small><span class="one-pager-card__action"><span class="one-pager-card__open-label">Open one-pager <span aria-hidden="true">↗</span></span><span class="one-pager-card__close-label">Close one-pager <span aria-hidden="true">↑</span></span></span></span>
+    </summary>
+    <div class="one-pager-card__detail">
+      <div class="one-pager-card__toolbar"><strong>Inline values</strong><span class="one-pager-card__downloads"><a :href="inlineValues" download>Download PNG</a><a :href="inlineValues" target="_blank" rel="noreferrer">Print / save as PDF</a></span></div>
+      <a :href="inlineValues" target="_blank" rel="noreferrer"><img :src="inlineValues" alt="Inline values illustrated with a mail merge example, where the induction location chip is replaced with the training room the applicant sees"></a>
+      <p>For step-by-step instructions, see <a href="../workflows/inline-values.html">Insert inline values</a>.</p>
+    </div>
+  </details>
+
   <details id="understanding-progressions" class="one-pager-card one-pager-card--wide">
     <summary>
       <span class="one-pager-card__preview"><img :src="understandingProgressions" alt="Understanding Progressions preview"></span>
@@ -158,11 +170,13 @@ access methods inside them, and finally the workflow structure that makes the ex
       <p>For more about application progress and workflow decisions, see <a href="/business/about-picmi/understanding-progressions">Progressions in workflows</a> and <a href="/business/article/managing-applications">Managing applications</a>. For help, <a href="/email-help">contact PICMI support</a>.</p>
     </div>
   </details>
+
 </div>
 
 <script setup lang="ts">
 import { onBeforeUnmount, onMounted } from 'vue'
 import engagingOrganisations from '../../img/engaging-organisations.png'
+import inlineValues from '../../img/inline-values.png'
 import jobseekerSignIn from '../../img/jobseeker-sign-in.png'
 import validatedAtSource from '../../img/validated-at-source.png'
 import managingApplications from '../../img/managing-applications.png'

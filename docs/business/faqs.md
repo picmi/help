@@ -641,8 +641,8 @@ one is set, or from the job's **End date** otherwise.
    and check **Job ends on**. If there is no personal override, check the job's **End date** in **Employment** > **Jobs**.
    If the date needs to change for an individual who has already accepted, see
    [how to change dates on an accepted application](#how-can-i-change-the-dates-of-a-job-on-an-accepted-application).
-3. In **Contracts**, find the template used by the job's workflow and open **Preview/edit**. Select **Navigate Inserted**
-   to see which fields the template already uses. If **End** is missing, switch to **Insert Fields** on the current
+3. In **Setup** > **Contract templates**, find the template used by the job's workflow and open **Preview/edit**. Choose
+   **Document fields** > **Used in document** to see which fields are present. If **End** is missing, choose **All fields** on the current
    version, click where the date belongs, insert **End** from the **Listing** group and click **Save**.
    See [how to insert fields](article/insert-fields-in-a-contract-template.md#insert-a-field-substitution).
 4. Adding **End** makes an end date required for every job whose workflow uses the template. Use the
@@ -817,7 +817,7 @@ details corresponds to **Opportunity Type Label** in the contract field list. Th
 
 If the template does not contain one of these chips, the value is not added to the contract automatically. Check the
 template in [Insert fields](article/insert-fields-in-a-contract-template) and
-use [Navigate inserted](article/navigate-inserted-fields-in-a-contract-template)
+use [Locate and remove fields](article/navigate-inserted-fields-in-a-contract-template)
 to see which fields are already used.
 
 Keep fixed contract wording for information that applies across jobs, and use substitutions for information that

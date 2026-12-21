@@ -218,23 +218,23 @@ whether that answer allows the participant to continue, requires review, or mean
 
 ## Configure progression rules
 
-In the Workflow Builder, progression rules connect a question answer to a progression outcome. The **Progressions**
-panel is available as a Beta feature.
+In Workflow Builder **Edit** mode, progression rules connect a question answer to a progression outcome.
+Use a **Single select** question. Each answer choice can have one rule.
 
-> **Important:** Progression rules can only be added to **Single select** questions. You can add up to one rule for
-each answer choice. If you cannot find a question when adding a rule, check that it is a Single select question.
+::: instructions
 
-1. Open **Setup** > **Workflows** and select **Edit** mode.
-2. Select **Progressions**.
-3. Select **Add progression rule**.
-4. Choose a question, its answer choice, and the outcome: **Review** or **Unable to Proceed**.
-5. Add an optional participant message and progression action when available.
-6. Save the rule.
+1. Open **Setup** > **Workflows**. Open the workflow in **Edit** mode.
+2. Locate the question on its workflow page and select **Show Rules**, or select **Add Progression Rule** from the
+   builder toolbar.
+3. Choose the question and answer choice if needed, then select **Review** or **Unable to Proceed**.
+4. Add a participant message or progression action where available, then save the rule.
+5. Expand the question's rule list and check the outcome beside the intended choice.
 
-PICMI treats **Continue** as the default path, so Continue answers are not listed in the progression summary. Use the
-search and outcome/page filters to find configured rules. Select a rule to edit it, or use **Remove rule** to
-permanently
-delete it.
+:::
+
+**Continue** is the default for a choice without a progression rule. Expand the question to show its Continue
+answers when you need to check them. Use the builder's search and rule filters to find existing rules, then open a
+rule to edit or remove it.
 
 ## Progression actions
 

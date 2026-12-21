@@ -19,8 +19,8 @@ Wondering about different workflows? Check out our [understanding workflows](../
 Before updating your workflow, you need your contract template ready to use.
 
 :::instructions
-1. Go to **Setup** → **Contracts**
-2. Click **Create Contract Template** (or [duplicate an existing template](../../article/duplicate-a-contract-template))
+1. Go to **Setup** > **Contract templates**
+2. Click **Create contract template** (or [duplicate an existing template](../../article/duplicate-a-contract-template))
 3. Name it clearly (e.g., "Employment Agreement Casual", "Employment Agreement Permanent")
 4. Paste your contract text into the editor
 5. Clean up any formatting issues from copying
@@ -53,19 +53,8 @@ employee name. Hover over chips for guidance on what each displays.
 
 ## Step 3: Duplicate your base workflow
 
-Rather than creating a workflow from scratch, duplicate it and update the copy.
-
-:::instructions
-1. Go to **Setup** → **Workflows**
-2. Locate the workflow you want to base your permanent workflow on
-3. Click &vellip; (vertical dots) to open the menu
-4. Select **Duplicate**
-5. Rename the duplicated workflow (e.g., "Orchard – Permanent")
-:::
-
-::: prompt
-Duplicating ensures your existing casual or fixed-term workflows remain intact and unaffected.
-:::
+Use [Copy a workflow](../../workflows/copying-workflows.md) to start from an existing workflow.
+Give the copy a name that identifies its purpose and check which library items it shares with the source.
 
 ## Step 4: Replace the contract template in the workflow
 

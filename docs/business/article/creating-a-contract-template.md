@@ -12,7 +12,7 @@ Since templates are designed for consistency, any changes to a contract must be 
 * [Search contract templates](search-contract-templates)
 * [Preview and edit a contract template](preview-and-edit-a-contract-template)
 * [Insert fields in a contract template](insert-fields-in-a-contract-template)
-* [Navigate inserted fields in a contract template](navigate-inserted-fields-in-a-contract-template)
+* [Locate and remove contract fields](navigate-inserted-fields-in-a-contract-template)
 :::
 
 ::: prompt
@@ -25,7 +25,7 @@ Limitations of contract substitutions: Contract templates in PICMI allow for per
 The status of the contract template is viewable per contract template row in the Contract Template view.
 
 1. Locate **Menu**, select **Contracts**
-2. Click **Create Contract Template**
+2. Click **Create contract template**
 3. Enter a name
 4. Click Create
 5. Enter the text and add field substitutions.

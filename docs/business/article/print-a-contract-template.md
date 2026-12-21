@@ -1,20 +1,15 @@
-# Print a Contract Template
+# Print a contract template
 
-An existing contract template can be printed. It will contain all the details of the previous contract template. 
+Open the template version you want to print. Your browser's print dialog also lets you save a PDF.
 
-::: prompt
-You can save as a PDF using the print function
+::: instructions
+
+1. Go to **Setup** > **Contract templates**.
+2. Find the template, open the :::icon dots-vertical::: menu and select **Preview/edit**.
+3. Check the document on screen. To print an older saved version, open :::icon history Version history::: and select
+   that version first.
+4. Select :::icon printer Print::: in the template header.
+5. In your browser's print dialog, select a printer and print. To save a PDF, select **Save as PDF** or your browser's
+   equivalent option.
+
 :::
-
-:::: instructions
-## To print 
-
-1. Locate Menu, select **Contracts**
-2. Locate the row :::icon checkbox-marked-outline::: with the contract template to print
-3. Click :::icon dots-vertical::: (vertical dots) to open menu
-4. Select **Preview/edit**
-5. Click print :::icon printer:::
-6. In the **Destination** dropdown, select your printer (or **Save as PDF**)
-7. Adjust print settings if needed (e.g., layout, margins, headers/footers).
-8. Click **Print**, (alternative if PDF, click **Save** and choose a location, and give your file a name.
-::::

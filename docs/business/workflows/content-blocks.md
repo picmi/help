@@ -18,6 +18,9 @@ Content Blocks can be used for:
 Note: workflows are also made up of [questions](./questions.md), Information, and contracts.
 :::
 
+Use an [inline value](./inline-values.md) in **Title** or **Additional details**, where available, to show a field,
+reuse a Value or display a result.
+
 ## Why use Content Blocks?
 
 Content Blocks are for:

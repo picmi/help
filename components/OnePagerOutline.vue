@@ -13,6 +13,7 @@ const isOnePagerPage = computed(() =>
 const explainers = [
   ['recruiting-people', 'Recruiting people'],
   ['managing-applications', 'Managing applications'],
+  ['understanding-progressions', 'Understanding Progressions'],
   ['engaging-organisations', 'Engaging organisations'],
   ['understanding-notifications', 'Understanding notifications'],
   ['understanding-users', 'Understanding users'],
@@ -21,6 +22,7 @@ const explainers = [
   ['workflow-design-hierarchy', 'Workflow design hierarchy'],
   ['jobseeker-sign-in', 'How jobseekers get back into PICMI'],
   ['validated-at-source', 'Validated at source'],
+  ['inline-values', 'Inline values'],
 ]
 </script>
 

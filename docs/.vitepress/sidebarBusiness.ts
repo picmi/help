@@ -225,6 +225,9 @@ export function sidebarBusiness() {
                 { text: 'Adding content blocks', link: '/business/workflows/content-blocks' },
                 { text: 'Removing from workflows', link: '/business/workflows/removing-from-workflows' },
                 { text: 'Validating workflows', link: '/business/workflows/validating-workflows' },
+                { text: 'Create and manage Values', link: '/business/workflows/values' },
+                { text: 'Insert inline values', link: '/business/workflows/inline-values' },
+                { text: 'Copy a workflow', link: '/business/workflows/copying-workflows' },
                 {
                     text: 'Documents', collapsed: false, items: [
                         { text: 'Linked files', link: '/business/workflows/linked-files' },
@@ -257,7 +260,7 @@ export function sidebarBusiness() {
                     link: '/business/article/filter-fields-by-group-label-in-a-contract-template'
                 },
                 {
-                    text: 'Navigate inserted',
+                    text: 'Locate and remove fields',
                     link: '/business/article/navigate-inserted-fields-in-a-contract-template'
                 },
                 { text: 'Duplicate', link: '/business/article/duplicate-a-contract-template' },
@@ -268,6 +271,7 @@ export function sidebarBusiness() {
             text: 'Integrations',
             collapsed: true,
             items: [
+                { text: 'Use PICMI with an agent', link: '/business/integrations/using-picmi-with-an-agent' },
                 { text: 'API authentication and planning', link: '/business/integrations/api-authentication' },
                 { text: 'Setting up', link: '/business/integrations/setting-up-integrations' },
                 {
