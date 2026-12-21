@@ -39,7 +39,7 @@ export function faq(md: MarkdownIt): void {
 export function prompt(md: MarkdownIt): void {
     const markdownTag = 'prompt';
     const matcher: RegExp = /^prompt\s*$/;
-    const openingTag = (content: string): string => `<prompt>\n\n`;
+    const openingTag = (_: string): string => `<prompt>\n\n`;
     const closingTag = '</prompt>\n';
     useMarkdownIt(md, markdownTag, matcher, openingTag, closingTag);
 }
@@ -52,3 +52,7 @@ export function explanation(md: MarkdownIt): void {
     md.use(container, 'explanation');
 }
 
+
+export function onePagerGallery(md: MarkdownIt): void {
+    useMarkdownIt(md, 'one-pager-gallery', /^one-pager-gallery$/, () => '<OnePagerGallery>', '</OnePagerGallery>\n');
+}

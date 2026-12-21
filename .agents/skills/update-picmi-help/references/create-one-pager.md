@@ -15,9 +15,9 @@ Paths in this workflow are relative to the Help Centre repository root. Follow t
 4. **Review the PNG as a teaching aid.** Check the generated text against the approved wording, read through the
    example in sequence, and check readability at Help Centre width and in print. Correct errors or ambiguities
    before registering the image.
-5. **Register and cross-link.** Add the image import in the `<script setup>` of
-   `docs/business/about-picmi/picmi-at-a-glance.md`. Add a gallery card with a unique hash ID, descriptive alt text,
-   and the existing PNG download and print controls. Add the same ID and label in
+5. **Register and cross-link.** Add the image import and card in `components/OnePagerGallery.vue`, which is
+   rendered by `docs/business/about-picmi/picmi-at-a-glance.md`. Give the card a unique hash ID, descriptive alt
+   text, and the existing PNG download and print controls. Add the same ID and label in
    `components/OnePagerOutline.vue` in gallery order. Place the new card and outline entry at the end unless the user
    specifies another position. Link the card to the detailed guide and the guide back to the card's hash. Verify any
    support cross-reference before using it. Keep gallery entries in the right-hand outline and Help Centre pages

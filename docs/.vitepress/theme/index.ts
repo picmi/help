@@ -1,5 +1,6 @@
 import DefaultTheme from 'vitepress/theme'
 import Layout from './Layout.vue'
+import OnePagerGallery from '../../../components/OnePagerGallery.vue'
 import './custom.css'
 import faq from '../../../components/faq.vue'
 import explanation from '../../../components/explanation.vue'
@@ -15,5 +16,6 @@ export default {
         app.component('explanation', explanation)
         app.component('prompt', prompt)
         app.component('instructions', instructions)
+        app.component('OnePagerGallery', OnePagerGallery)
     },
 } satisfies Theme;

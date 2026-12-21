@@ -3,7 +3,7 @@ import { defineConfig } from 'vitepress'
 import { nav } from './nav';
 import { sidebarJobseeker } from './sidebarJobseeker';
 import { sidebarBusiness } from './sidebarBusiness';
-import { explanation, faq, instructions, prompt } from '../../plugins/markdown-it-block';
+import { explanation, faq, instructions, onePagerGallery, prompt } from '../../plugins/markdown-it-block';
 import { icon } from '../../plugins/markdown-it-inline';
 
 // const version = '1.0.0';
@@ -19,6 +19,7 @@ export default defineConfig({
             instructions(md);
             explanation(md);
             prompt(md);
+            onePagerGallery(md);
             icon(md);
         }
     },
