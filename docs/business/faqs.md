@@ -1307,20 +1307,35 @@ respond at different times.
 
 **Vary the existing agreements**
 
-1. If the extension applies to everyone on a job, [update the job's end date](article/opportunity-status.md#update-opportunity-dates)
-   in **Employment** > **Jobs**. If it applies only to selected employees, use individual conditions.
-2. In **People**, select the affected **Accepted** applications and choose **Reissue**. Use
+1. Contact the employees you want to extend before reissuing. Explain why you are proposing the extension, give them
+   the proposed end date, and tell them when to expect the updated agreement. Keep a written record of who received
+   the proposal and what you communicated.
+2. If the extension applies to everyone on a job, [update the job's end date](article/opportunity-status.md#update-opportunity-dates)
+   in **Employment** > **Jobs**. For selected employees, keep the job's current end date and update each selected
+   application in step 4.
+3. In **People**, select only the **Accepted** applications for employees you are offering the extension to. Use
    [**Bulk Status Change**](article/bulk-status-change.md) to reissue multiple applications with a shared status message
    explaining the proposed extension and asking employees to review it.
-3. If an employee needs an individual end date or already has an end date override, open
+4. For each application that needs an individual end date, including any with an existing end date override, open the
+   application's :::icon dots-vertical::: menu and select
    [**Personalise job conditions**](article/creating-individual-employment-conditions.md#change-personal-conditions) and
-   update **Job ends on** as soon as you reissue, because reissuing notifies the employee. Check that the revised
-   agreement shows the intended end date and the reason for the fixed term. Each employee must accept the revised terms.
+   set **Job ends on** to the new date, then select **Save**. Bulk reissue applies the status change and message.
+   Enter individual end dates one application at a time. Reissuing notifies employees, so update the dates immediately
+   afterwards and work in small batches if needed. Check that the revised terms show the intended end date and
+   the reason for the fixed term. Each employee must accept the revised terms.
 
 Reissuing an accepted agreement carries no additional PICMI fee. Following up on the original applications may take
-more staff time than tracking acceptances on a separate job. Use your own HR records to track who has accepted,
-declined or is still to respond. Avoid cancelling an existing application to record that an employee declined the
-extension or has yet to respond.
+more staff time than tracking acceptances on a separate job, especially when some employees decline or have yet to
+respond. Keep a tracker in your HR records so you can follow up before the current agreements expire. Use these
+PICMI records to reconcile responses:
+
+- Check **Status History** for the reissue and any subsequent acceptance.
+- Review [status messages](article/status-message.md) for what you communicated and any follow-up you recorded.
+- After acceptance, open [**Contract and details**](article/contract-and-personal-details.md#view-application-details)
+  and check the **Contract** tab to confirm the agreed end date.
+
+Record each employee's outcome as accepted, declined or awaiting a response. Avoid cancelling an existing application
+to record that an employee declined the extension or has yet to respond.
 
 **Issue new agreements for the extra work period**
 
