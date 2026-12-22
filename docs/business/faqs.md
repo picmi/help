@@ -427,14 +427,25 @@ Adjust intake capacity settings based on the number of people you expect
 :::
 ::::
 
-::: faq There is 'No Intake Availability', what should I do?
-This usually happens when the job has '[No positions left](about-picmi/applications.md#restrictions-on-actions)'.
-You can see this as a business user in **Jobs** in the [Remaining
-](article/opportunity-controls.md#view-job-bucket-settings) column.
+:::: faq There is 'No Intake Availability', what should I do?
+Job seekers can only proceed when the job's **Status** is **open** or **started**. Once the job's **End Date** has
+passed, the job is **closed** and job seekers cannot proceed, even if **Available Capacity** shows places left.
+Intake settings control availability separately.
 
-If you want to increase the number of positions in the job bucket, increase
-the [Capacity Limit](article/opportunity-controls.md#application-controls) setting in the job
+::: instructions
+1. In **Employment** > **Jobs**, find the job and check that its **Status** is **open** or **started**.
+2. If the job shows **closed**, open its menu and select **Edit** > **Details** > **Start and End Dates**. Check the
+   job's dates. If the **End Date** has passed and the job is continuing, extend the **End Date** and select **Save**.
+   Return to **Jobs** and confirm the **Status** is **open** or **started** before continuing with the intake checks.
+   [Update opportunity dates](article/opportunity-status.md#update-opportunity-dates)
+3. In the job's **Edit** menu, open [**Intake & Invites Only**](article/opportunity-controls.md#change-intake-invites-only).
+   **Intake Closed** pauses intake even when there are places left. If it is on and you want to reopen intake,
+   switch it off and select **Save**.
+4. Check **Intake Start Date** and **Intake End Date** separately. These dates control when intake is available.
+5. If intake is open and [**Remaining**](article/opportunity-controls.md#view-intake-settings) shows no places left,
+   increase the **Capacity Limit** if you want to make more places available. Select **Save** and check **Remaining** again.
 :::
+::::
 
 :::: faq Someone can't complete (In Progress) because there are 'No Positions Left', what should I do?
 This happens when the job has no intake availability.
