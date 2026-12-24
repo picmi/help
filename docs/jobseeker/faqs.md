@@ -41,6 +41,24 @@ This means you will need to complete the application answers again, including an
 However, within the same organisation, if there are subsequent applications or an application is reissued, your previously provided answers will be retained and available.
 :::
 
+::: faq What does Business Review Pending mean, and do I need to do anything?
+**Business Review Pending** means the employer needs to review one or more of your answers before your application can
+move to the offer stage. Sign in to PICMI with the email address you applied with, open the application, and check for
+unfinished questions or instructions from the employer. If you have completed your answers and there are no further
+instructions, wait for the employer's review. Check your PICMI notifications or email for an update.
+
+If the review is still pending and you need an update, contact the employer's hiring team. They can check your
+application, tell you whether they need anything else from you, and confirm when you should start.
+See [application review notifications](article/notifications.md#review-outcomes-in-application-notifications).
+:::
+
+::: faq My employment agreement shows a start date while my review is pending. Is my job confirmed?
+Check the [application status](article/applications.md#application-status) in PICMI. While the employer's review is
+pending, treat the start date shown in the agreement as provisional and ask the hiring team to confirm it. Once the
+application shows **Completed**, your agreement is finalised. If the agreement is available, check it for the employer's
+contact details.
+:::
+
 ::: faq What does an application review notification mean?
 You receive an update when the business has completed its review decisions and your application can continue, or when
 PICMI determines that your application cannot proceed. The notification summarizes review outcomes and any messages
